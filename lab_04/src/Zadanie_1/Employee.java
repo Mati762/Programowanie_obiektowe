@@ -16,12 +16,12 @@ public class Employee extends Person {
         System.out.println("Nazwisko: " + lastName);
         System.out.println("Stanowisko: " + position);
     }
-
+/*
     public static void main(){
-        Employee pracownik = new Employee("Mateusz", "Wielk", "Kierownik");
+        Employee1 pracownik = new Employee1("Mateusz", "Wielk", "Kierownik");
         pracownik.displayData();
     }
-
+*/
 
 
 }
