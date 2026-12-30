@@ -11,3 +11,6 @@ public class Main {
         }
     }
 }
+
+// IllegalArgumentException (unchecked) użyto do dla błędnych danych wejściowych
+// InsufficientFundsException (checked) użyto jako wyjątku domenowego dla normalnego, ale przewidywalnego przypadku
